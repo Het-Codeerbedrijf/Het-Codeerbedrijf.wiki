@@ -1,1 +1,3 @@
-Welcome to the Het-Codeerbedrijf wiki!
+[https://hetcodeerbedrijf.nl](https://hetcodeerbedrijf.nl)
+
+Zie pagina's hier rechts voor verdere informatie
